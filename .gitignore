@@ -18,11 +18,11 @@ env/
 !.env.template
 
 # Local datasets; keep README, metadata and small samples trackable
-/data/local/
+/输入图片/本地数据/
 
 # Generated experiment outputs; keep directory documentation
-/outputs/*
-!/outputs/README.md
+/输出/*
+!/输出/.gitkeep
 
 # Local IDE state
 .idea/
